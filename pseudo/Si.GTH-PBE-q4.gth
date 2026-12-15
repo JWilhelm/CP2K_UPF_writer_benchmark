@@ -1,0 +1,9 @@
+Si GTH-PBE-q4 from CP2K GTH_POTENTIALS, ABINIT pspcod 10 format as read by QE readgth
+14 4 261215     zatom, zion, pspdat
+10 11 1 0 2001 0     pspcod, pspxc, lmax, lloc, mmax, r2well
+0.44000000 1 -6.26928833     rloc, nloc, c1..
+2     nnonloc
+0.43563383 2 8.95174150 -2.70627082
+    3.49378060
+0.49794218 1 2.43127673
+    0.00000000

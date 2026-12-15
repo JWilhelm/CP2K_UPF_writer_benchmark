@@ -1,0 +1,17 @@
+&control
+  calculation = 'scf', prefix = 'AlAs_soc_prT', outdir = './tmp', pseudo_dir = '<benchmark directory>/pseudo', verbosity = 'high'
+/
+&system
+  ibrav=2, celldm(1)=10.6969, nat = 2, ntyp = 2, ecutwfc = 60, nbnd = 16, occupations = 'fixed', noncolin = .true., lspinorb = .true.
+/
+&electrons
+  conv_thr = 1.0d-10
+/
+ATOMIC_SPECIES
+Al 26.982 Al.GTH-PBE-q3.pr.upf
+As 74.922 As.GTH-PBE-q5-SOC.pr.upf
+ATOMIC_POSITIONS crystal
+Al 0 0 0
+As 0.25 0.25 0.25
+K_POINTS automatic
+4 4 4 0 0 0

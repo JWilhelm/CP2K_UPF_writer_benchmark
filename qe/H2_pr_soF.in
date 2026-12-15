@@ -1,0 +1,16 @@
+&control
+  calculation = 'scf', prefix = 'H2_prF', outdir = './tmp', pseudo_dir = '<benchmark directory>/pseudo', verbosity = 'high'
+/
+&system
+  ibrav=1, celldm(1)=15.0, nat = 2, ntyp = 1, ecutwfc = 60, nbnd = 4, occupations = 'fixed'
+/
+&electrons
+  conv_thr = 1.0d-10
+/
+ATOMIC_SPECIES
+H 1.008 H.GTH-PBE-q1.pr.upf
+ATOMIC_POSITIONS angstrom
+H 0 0 0
+H 0 0 0.74
+K_POINTS automatic
+1 1 1 0 0 0

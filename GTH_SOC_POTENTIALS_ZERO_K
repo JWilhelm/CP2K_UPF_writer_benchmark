@@ -1,0 +1,31 @@
+# As GTH-PBE-q5 and Sb GTH-PBE-q5 of CP2K data/GTH_SOC_POTENTIALS with all spin-orbit coefficients k set to zero.
+# The UPF file of such a potential has two identical projectors for j = l - 1/2 and j = l + 1/2, so QE with
+# lspinorb = .true. must give the same total energy as the scalar analytic .gth file.
+As GTH-PBE-q5 GTH-PBE
+    2    3
+     0.52000000    0
+    3  SOC
+     0.45554957    3     5.52067327     0.03512220    -1.06108239
+                                       -1.77119320     2.73970295
+                                                      -2.17457180
+     0.55460557    2     1.02179156     0.62920826
+                                       -0.74448925
+                         0.00000000     0.00000000
+                                        0.00000000
+     0.70368872    1     0.31479504
+                         0.00000000
+#
+Sb GTH-PBE-q5 GTH-PBE
+    2    3
+     0.59000000    1     7.92852084
+    3  SOC
+     0.55613636    3     1.43047790     1.26142599    -0.92323353
+                                       -3.13013340     2.38377872
+                                                      -1.89206570
+     0.62275507    2     0.56147233     0.30484522
+                                       -0.36069773
+                         0.00000000     0.00000000
+                                        0.00000000
+     0.88948576    1     0.27086864
+                         0.00000000
+#

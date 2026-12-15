@@ -1,0 +1,18 @@
+&control
+  calculation = 'scf', prefix = 'H2O_gthF', outdir = './tmp', pseudo_dir = '<benchmark directory>/pseudo', verbosity = 'high'
+/
+&system
+  ibrav=1, celldm(1)=15.0, nat = 3, ntyp = 2, ecutwfc = 60, nbnd = 8, occupations = 'fixed'
+/
+&electrons
+  conv_thr = 1.0d-10
+/
+ATOMIC_SPECIES
+H 1.008 H.GTH-PBE-q1.gth
+O 15.999 O.GTH-PBE-q6.gth
+ATOMIC_POSITIONS angstrom
+O 0 0 0
+H 0.7572 0.5865 0
+H -0.7572 0.5865 0
+K_POINTS automatic
+1 1 1 0 0 0

@@ -1,0 +1,16 @@
+&control
+  calculation = 'scf', prefix = 'C_prF', outdir = './tmp', pseudo_dir = '<benchmark directory>/pseudo', verbosity = 'high'
+/
+&system
+  ibrav=2, celldm(1)=6.7406, nat = 2, ntyp = 1, ecutwfc = 60, nbnd = 8, occupations = 'fixed'
+/
+&electrons
+  conv_thr = 1.0d-10
+/
+ATOMIC_SPECIES
+C 12.011 C.GTH-PBE-q4.pr.upf
+ATOMIC_POSITIONS crystal
+C 0 0 0
+C 0.25 0.25 0.25
+K_POINTS automatic
+4 4 4 0 0 0

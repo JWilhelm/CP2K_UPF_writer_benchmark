@@ -1,0 +1,17 @@
+&control
+  calculation = 'scf', prefix = 'AlSb_gthF', outdir = './tmp', pseudo_dir = '<benchmark directory>/pseudo', verbosity = 'high'
+/
+&system
+  ibrav=2, celldm(1)=11.5944, nat = 2, ntyp = 2, ecutwfc = 60, nbnd = 8, occupations = 'fixed'
+/
+&electrons
+  conv_thr = 1.0d-10
+/
+ATOMIC_SPECIES
+Al 26.982 Al.GTH-PBE-q3.gth
+Sb 121.76 Sb.GTH-PBE-q5.gth
+ATOMIC_POSITIONS crystal
+Al 0 0 0
+Sb 0.25 0.25 0.25
+K_POINTS automatic
+4 4 4 0 0 0
